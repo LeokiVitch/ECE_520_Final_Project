@@ -1,0 +1,9 @@
+10:57:16 DEBUG : Logs will be stored at 'C:/Users/domev/ECE520/final_project_520/IDE.log'.
+10:57:21 INFO  : Registering command handlers for Vitis TCF services
+10:57:21 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\domev\ECE520\final_project_520\temp_xsdb_launch_script.tcl
+10:57:22 INFO  : Platform repository initialization has completed.
+10:57:27 INFO  : XSCT server has started successfully.
+10:57:27 INFO  : Successfully done setting XSCT server connection channel  
+10:57:32 INFO  : plnx-install-location is set to ''
+10:57:32 INFO  : Successfully done setting workspace for the tool. 
+10:57:32 INFO  : Successfully done query RDI_DATADIR 

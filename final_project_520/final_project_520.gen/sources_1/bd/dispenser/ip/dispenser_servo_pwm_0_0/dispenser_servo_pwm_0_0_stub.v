@@ -1,0 +1,25 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+// Date        : Sat Dec  5 01:37:59 2026
+// Host        : eves running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub
+//               c:/Users/domev/ECE520/final_project_520/final_project_520.gen/sources_1/bd/dispenser/ip/dispenser_servo_pwm_0_0/dispenser_servo_pwm_0_0_stub.v
+// Design      : dispenser_servo_pwm_0_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xc7z010clg400-1
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* X_CORE_INFO = "servo_pwm,Vivado 2023.1" *)
+module dispenser_servo_pwm_0_0(clk, rst_n, pulse_ticks, servo_pwm)
+/* synthesis syn_black_box black_box_pad_pin="rst_n,pulse_ticks[31:0],servo_pwm" */
+/* synthesis syn_force_seq_prim="clk" */;
+  input clk /* synthesis syn_isclock = 1 */;
+  input rst_n;
+  input [31:0]pulse_ticks;
+  output servo_pwm;
+endmodule

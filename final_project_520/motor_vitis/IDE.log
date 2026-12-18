@@ -1,0 +1,1385 @@
+10:59:39 DEBUG : Logs will be stored at 'C:/Users/domev/ECE520/final_project_520/motor_vitis/IDE.log'.
+10:59:43 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\domev\ECE520\final_project_520\motor_vitis\temp_xsdb_launch_script.tcl
+10:59:43 INFO  : Registering command handlers for Vitis TCF services
+10:59:44 INFO  : Platform repository initialization has completed.
+10:59:46 INFO  : XSCT server has started successfully.
+10:59:46 INFO  : plnx-install-location is set to ''
+10:59:46 INFO  : Successfully done setting XSCT server connection channel  
+10:59:46 INFO  : Successfully done query RDI_DATADIR 
+10:59:46 INFO  : Successfully done setting workspace for the tool. 
+11:02:32 INFO  : Result from executing command 'getProjects': motor_plat
+11:02:32 INFO  : Result from executing command 'getPlatforms': xilinx_zcu102_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+11:04:06 INFO  : No changes in MSS file content so sources will not be generated.
+11:04:48 INFO  : Result from executing command 'getProjects': motor_plat
+11:04:48 INFO  : Result from executing command 'getPlatforms': motor_plat|C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/motor_plat.xpfm;xilinx_zcu102_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|C:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+11:12:15 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+11:12:40 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+11:12:49 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+11:13:20 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+11:15:19 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:15:20 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+11:15:20 INFO  : 'jtag frequency' command is executed.
+11:15:20 INFO  : Context for 'APU' is selected.
+11:15:20 INFO  : System reset is completed.
+11:15:23 INFO  : 'after 3000' command is executed.
+11:15:23 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+11:15:24 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+11:15:24 INFO  : Context for 'APU' is selected.
+11:15:24 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+11:15:24 INFO  : 'configparams force-mem-access 1' command is executed.
+11:15:24 INFO  : Context for 'APU' is selected.
+11:15:24 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+11:15:25 INFO  : 'ps7_init' command is executed.
+11:15:25 INFO  : 'ps7_post_config' command is executed.
+11:15:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:15:25 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:15:25 INFO  : 'configparams force-mem-access 0' command is executed.
+11:15:25 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:15:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:15:26 INFO  : 'con' command is executed.
+11:15:26 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:15:26 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+11:34:24 INFO  : Disconnected from the channel tcfchan#3.
+11:34:25 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:34:25 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+11:34:25 INFO  : 'jtag frequency' command is executed.
+11:34:25 INFO  : Context for 'APU' is selected.
+11:34:25 INFO  : System reset is completed.
+11:34:28 INFO  : 'after 3000' command is executed.
+11:34:28 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+11:34:29 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+11:34:29 INFO  : Context for 'APU' is selected.
+11:34:29 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+11:34:29 INFO  : 'configparams force-mem-access 1' command is executed.
+11:34:29 INFO  : Context for 'APU' is selected.
+11:34:29 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+11:34:30 INFO  : 'ps7_init' command is executed.
+11:34:30 INFO  : 'ps7_post_config' command is executed.
+11:34:30 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:34:30 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:34:30 INFO  : 'configparams force-mem-access 0' command is executed.
+11:34:30 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:34:30 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:34:30 INFO  : 'con' command is executed.
+11:34:30 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:34:30 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+11:35:30 INFO  : Disconnected from the channel tcfchan#4.
+11:35:31 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:35:40 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+11:35:40 ERROR : Could not find Jtag device on the board for connection 'Local'.
+
+
+Troubleshooting hints:
+1. Check whether board is connected to system properly.
+2. In case of zynq board, check whether Digilent/Xilinx cable switch settings are correct.
+3. If you are using Xilinx Platform Cable USB, ensure that status LED is green.
+11:35:49 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:35:49 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+11:35:49 INFO  : 'jtag frequency' command is executed.
+11:35:49 INFO  : Context for 'APU' is selected.
+11:35:49 INFO  : System reset is completed.
+11:35:52 INFO  : 'after 3000' command is executed.
+11:35:52 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+11:35:53 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+11:35:53 INFO  : Context for 'APU' is selected.
+11:35:53 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+11:35:53 INFO  : 'configparams force-mem-access 1' command is executed.
+11:35:53 INFO  : Context for 'APU' is selected.
+11:35:53 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+11:35:54 INFO  : 'ps7_init' command is executed.
+11:35:54 INFO  : 'ps7_post_config' command is executed.
+11:35:54 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:35:54 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:35:54 INFO  : 'configparams force-mem-access 0' command is executed.
+11:35:54 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:35:54 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:35:54 INFO  : 'con' command is executed.
+11:35:54 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:35:54 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+11:37:12 INFO  : Disconnected from the channel tcfchan#5.
+11:37:13 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:37:13 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+11:37:13 INFO  : 'jtag frequency' command is executed.
+11:37:13 INFO  : Context for 'APU' is selected.
+11:37:13 INFO  : System reset is completed.
+11:37:16 INFO  : 'after 3000' command is executed.
+11:37:16 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+11:37:17 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+11:37:17 INFO  : Context for 'APU' is selected.
+11:37:17 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+11:37:17 INFO  : 'configparams force-mem-access 1' command is executed.
+11:37:17 INFO  : Context for 'APU' is selected.
+11:37:17 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+11:37:18 INFO  : 'ps7_init' command is executed.
+11:37:18 INFO  : 'ps7_post_config' command is executed.
+11:37:18 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:37:18 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:37:18 INFO  : 'configparams force-mem-access 0' command is executed.
+11:37:18 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:37:18 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:37:18 INFO  : 'con' command is executed.
+11:37:18 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:37:18 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+11:39:29 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+11:39:46 INFO  : Disconnected from the channel tcfchan#6.
+11:39:47 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:39:47 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+11:39:47 INFO  : 'jtag frequency' command is executed.
+11:39:47 INFO  : Context for 'APU' is selected.
+11:39:47 INFO  : System reset is completed.
+11:39:50 INFO  : 'after 3000' command is executed.
+11:39:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+11:39:52 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+11:39:52 INFO  : Context for 'APU' is selected.
+11:39:52 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+11:39:52 INFO  : 'configparams force-mem-access 1' command is executed.
+11:39:52 INFO  : Context for 'APU' is selected.
+11:39:52 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+11:39:52 INFO  : 'ps7_init' command is executed.
+11:39:52 INFO  : 'ps7_post_config' command is executed.
+11:39:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:39:52 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:39:52 INFO  : 'configparams force-mem-access 0' command is executed.
+11:39:52 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:39:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:39:52 INFO  : 'con' command is executed.
+11:39:52 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+11:39:52 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:09:59 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:11:14 INFO  : Disconnected from the channel tcfchan#8.
+20:11:15 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:11:15 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:11:15 ERROR : port closed
+20:11:15 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+20:11:15 ERROR : port closed
+20:12:11 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:12:11 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:12:11 INFO  : 'jtag frequency' command is executed.
+20:12:11 INFO  : Context for 'APU' is selected.
+20:12:11 INFO  : System reset is completed.
+20:12:14 INFO  : 'after 3000' command is executed.
+20:12:14 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:12:15 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:12:15 INFO  : Context for 'APU' is selected.
+20:12:15 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:12:15 INFO  : 'configparams force-mem-access 1' command is executed.
+20:12:15 INFO  : Context for 'APU' is selected.
+20:12:15 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:12:16 INFO  : 'ps7_init' command is executed.
+20:12:16 INFO  : 'ps7_post_config' command is executed.
+20:12:16 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:12:16 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:12:16 INFO  : 'configparams force-mem-access 0' command is executed.
+20:12:16 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:12:16 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:12:16 INFO  : 'con' command is executed.
+20:12:16 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:12:16 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:13:06 INFO  : Disconnected from the channel tcfchan#9.
+20:13:07 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:13:08 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:13:08 INFO  : 'jtag frequency' command is executed.
+20:13:08 INFO  : Context for 'APU' is selected.
+20:13:08 INFO  : System reset is completed.
+20:13:11 INFO  : 'after 3000' command is executed.
+20:13:11 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:13:12 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:13:12 INFO  : Context for 'APU' is selected.
+20:13:12 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:13:12 INFO  : 'configparams force-mem-access 1' command is executed.
+20:13:12 INFO  : Context for 'APU' is selected.
+20:13:12 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:13:13 INFO  : 'ps7_init' command is executed.
+20:13:13 INFO  : 'ps7_post_config' command is executed.
+20:13:13 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:13:13 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:13:13 INFO  : 'configparams force-mem-access 0' command is executed.
+20:13:13 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:13:13 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:13:13 INFO  : 'con' command is executed.
+20:13:13 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:13:13 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:24:09 INFO  : Disconnected from the channel tcfchan#10.
+20:24:10 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:24:28 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+20:24:28 ERROR : Could not find ARM device on the board for connection 'Local'.
+Check if the target is in:
+1. Split JTAG - No operations are possible with ARM DAP.
+2. Non JTAG bootmode - Bootrom may need time to enable DAP.
+Please try again.
+
+
+Troubleshooting hints:
+1. Check whether board is connected to system properly.
+2. In case of zynq board, check whether Digilent/Xilinx cable switch settings are correct.
+3. If you are using Xilinx Platform Cable USB, ensure that status LED is green.
+20:24:37 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:24:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+20:24:55 ERROR : Could not find ARM device on the board for connection 'Local'.
+Check if the target is in:
+1. Split JTAG - No operations are possible with ARM DAP.
+2. Non JTAG bootmode - Bootrom may need time to enable DAP.
+Please try again.
+
+
+Troubleshooting hints:
+1. Check whether board is connected to system properly.
+2. In case of zynq board, check whether Digilent/Xilinx cable switch settings are correct.
+3. If you are using Xilinx Platform Cable USB, ensure that status LED is green.
+20:25:13 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:25:14 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:25:14 INFO  : 'jtag frequency' command is executed.
+20:25:14 INFO  : Context for 'APU' is selected.
+20:25:14 INFO  : System reset is completed.
+20:25:17 INFO  : 'after 3000' command is executed.
+20:25:17 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:25:18 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:25:19 INFO  : Context for 'APU' is selected.
+20:25:19 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:25:19 INFO  : 'configparams force-mem-access 1' command is executed.
+20:25:19 INFO  : Context for 'APU' is selected.
+20:25:19 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:25:19 INFO  : 'ps7_init' command is executed.
+20:25:19 INFO  : 'ps7_post_config' command is executed.
+20:25:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:25:19 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:25:19 INFO  : 'configparams force-mem-access 0' command is executed.
+20:25:19 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:25:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:25:19 INFO  : 'con' command is executed.
+20:25:19 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:25:19 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:28:31 INFO  : Disconnected from the channel tcfchan#11.
+20:28:32 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:28:32 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:28:32 ERROR : port closed
+20:28:32 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+20:28:32 ERROR : port closed
+20:28:39 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:28:39 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:28:39 INFO  : 'jtag frequency' command is executed.
+20:28:39 INFO  : Context for 'APU' is selected.
+20:28:39 INFO  : System reset is completed.
+20:28:42 INFO  : 'after 3000' command is executed.
+20:28:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:28:44 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:28:44 INFO  : Context for 'APU' is selected.
+20:28:44 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:28:44 INFO  : 'configparams force-mem-access 1' command is executed.
+20:28:44 INFO  : Context for 'APU' is selected.
+20:28:44 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:28:44 INFO  : 'ps7_init' command is executed.
+20:28:44 INFO  : 'ps7_post_config' command is executed.
+20:28:44 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:28:44 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:28:45 INFO  : 'configparams force-mem-access 0' command is executed.
+20:28:45 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:28:45 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:28:45 INFO  : 'con' command is executed.
+20:28:45 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:28:45 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:29:33 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:30:55 INFO  : Disconnected from the channel tcfchan#12.
+20:30:56 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:30:57 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:30:57 ERROR : port closed
+20:30:57 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+20:30:57 ERROR : port closed
+20:31:05 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:31:05 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:31:05 INFO  : 'jtag frequency' command is executed.
+20:31:05 INFO  : Context for 'APU' is selected.
+20:31:05 INFO  : System reset is completed.
+20:31:08 INFO  : 'after 3000' command is executed.
+20:31:08 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:31:09 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:31:10 INFO  : Context for 'APU' is selected.
+20:31:10 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:31:10 INFO  : 'configparams force-mem-access 1' command is executed.
+20:31:10 INFO  : Context for 'APU' is selected.
+20:31:10 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:31:10 INFO  : 'ps7_init' command is executed.
+20:31:10 INFO  : 'ps7_post_config' command is executed.
+20:31:10 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:31:10 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:31:10 INFO  : 'configparams force-mem-access 0' command is executed.
+20:31:10 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:31:10 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:31:10 INFO  : 'con' command is executed.
+20:31:10 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:31:10 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:35:01 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:35:09 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:35:39 INFO  : Disconnected from the channel tcfchan#14.
+20:35:40 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:35:40 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:35:40 INFO  : 'jtag frequency' command is executed.
+20:35:40 INFO  : Context for 'APU' is selected.
+20:35:40 INFO  : System reset is completed.
+20:35:43 INFO  : 'after 3000' command is executed.
+20:35:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:35:45 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:35:45 INFO  : Context for 'APU' is selected.
+20:35:45 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:35:45 INFO  : 'configparams force-mem-access 1' command is executed.
+20:35:45 INFO  : Context for 'APU' is selected.
+20:35:45 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:35:45 INFO  : 'ps7_init' command is executed.
+20:35:45 INFO  : 'ps7_post_config' command is executed.
+20:35:45 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:35:45 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:35:45 INFO  : 'configparams force-mem-access 0' command is executed.
+20:35:45 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:35:46 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:35:46 INFO  : 'con' command is executed.
+20:35:46 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:35:46 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:36:16 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:36:16 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:36:16 INFO  : 'jtag frequency' command is executed.
+20:36:16 INFO  : Context for 'APU' is selected.
+20:36:16 INFO  : System reset is completed.
+20:36:19 INFO  : 'after 3000' command is executed.
+20:36:19 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:36:21 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:36:21 INFO  : Context for 'APU' is selected.
+20:36:21 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:36:21 INFO  : 'configparams force-mem-access 1' command is executed.
+20:36:21 INFO  : Context for 'APU' is selected.
+20:36:21 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:36:21 INFO  : 'ps7_init' command is executed.
+20:36:21 INFO  : 'ps7_post_config' command is executed.
+20:36:21 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:36:21 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:36:21 INFO  : 'configparams force-mem-access 0' command is executed.
+20:36:21 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:36:21 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:36:21 INFO  : 'con' command is executed.
+20:36:21 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:36:21 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\systemdebugger_motor_app_system_standalone.tcl'
+20:47:24 INFO  : Disconnected from the channel tcfchan#16.
+20:47:25 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:47:25 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:47:25 INFO  : 'jtag frequency' command is executed.
+20:47:25 INFO  : Context for 'APU' is selected.
+20:47:25 INFO  : System reset is completed.
+20:47:28 INFO  : 'after 3000' command is executed.
+20:47:28 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:47:29 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:47:29 INFO  : Context for 'APU' is selected.
+20:47:29 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:47:29 INFO  : 'configparams force-mem-access 1' command is executed.
+20:47:29 INFO  : Context for 'APU' is selected.
+20:47:29 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:47:30 INFO  : 'ps7_init' command is executed.
+20:47:30 INFO  : 'ps7_post_config' command is executed.
+20:47:30 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:47:30 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:47:30 INFO  : 'configparams force-mem-access 0' command is executed.
+20:47:30 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:47:30 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:47:30 INFO  : 'con' command is executed.
+20:47:30 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:47:30 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:47:43 INFO  : Disconnected from the channel tcfchan#17.
+20:47:44 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:47:44 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:47:44 INFO  : 'jtag frequency' command is executed.
+20:47:44 INFO  : Context for 'APU' is selected.
+20:47:44 INFO  : System reset is completed.
+20:47:47 INFO  : 'after 3000' command is executed.
+20:47:47 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:47:48 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:47:48 INFO  : Context for 'APU' is selected.
+20:47:48 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:47:48 INFO  : 'configparams force-mem-access 1' command is executed.
+20:47:48 INFO  : Context for 'APU' is selected.
+20:47:48 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:47:49 INFO  : 'ps7_init' command is executed.
+20:47:49 INFO  : 'ps7_post_config' command is executed.
+20:47:49 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:47:49 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:47:49 INFO  : 'configparams force-mem-access 0' command is executed.
+20:47:49 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:47:49 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:47:49 INFO  : 'con' command is executed.
+20:47:49 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:47:49 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:49:35 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:49:51 INFO  : Disconnected from the channel tcfchan#18.
+20:49:52 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:49:52 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:49:52 INFO  : 'jtag frequency' command is executed.
+20:49:52 INFO  : Context for 'APU' is selected.
+20:49:52 INFO  : System reset is completed.
+20:49:55 INFO  : 'after 3000' command is executed.
+20:49:55 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:49:57 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:49:57 INFO  : Context for 'APU' is selected.
+20:49:57 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:49:57 INFO  : 'configparams force-mem-access 1' command is executed.
+20:49:57 INFO  : Context for 'APU' is selected.
+20:49:57 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:49:57 INFO  : 'ps7_init' command is executed.
+20:49:57 INFO  : 'ps7_post_config' command is executed.
+20:49:57 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:49:57 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:49:57 INFO  : 'configparams force-mem-access 0' command is executed.
+20:49:57 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:49:57 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:49:57 INFO  : 'con' command is executed.
+20:49:57 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:49:57 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:50:24 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:50:35 INFO  : Disconnected from the channel tcfchan#20.
+20:50:36 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:50:36 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:50:36 INFO  : 'jtag frequency' command is executed.
+20:50:36 INFO  : Context for 'APU' is selected.
+20:50:36 INFO  : System reset is completed.
+20:50:39 INFO  : 'after 3000' command is executed.
+20:50:39 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:50:40 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:50:40 INFO  : Context for 'APU' is selected.
+20:50:40 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:50:40 INFO  : 'configparams force-mem-access 1' command is executed.
+20:50:40 INFO  : Context for 'APU' is selected.
+20:50:40 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:50:41 INFO  : 'ps7_init' command is executed.
+20:50:41 INFO  : 'ps7_post_config' command is executed.
+20:50:41 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:50:41 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:50:41 INFO  : 'configparams force-mem-access 0' command is executed.
+20:50:41 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:50:41 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:50:41 INFO  : 'con' command is executed.
+20:50:41 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:50:41 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:51:16 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:51:25 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:51:32 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+20:51:40 INFO  : Disconnected from the channel tcfchan#21.
+20:51:41 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:51:41 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:51:41 INFO  : 'jtag frequency' command is executed.
+20:51:41 INFO  : Context for 'APU' is selected.
+20:51:41 INFO  : System reset is completed.
+20:51:44 INFO  : 'after 3000' command is executed.
+20:51:44 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:51:45 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:51:45 INFO  : Context for 'APU' is selected.
+20:51:45 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:51:45 INFO  : 'configparams force-mem-access 1' command is executed.
+20:51:45 INFO  : Context for 'APU' is selected.
+20:51:45 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:51:46 INFO  : 'ps7_init' command is executed.
+20:51:46 INFO  : 'ps7_post_config' command is executed.
+20:51:46 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:51:46 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:51:46 INFO  : 'configparams force-mem-access 0' command is executed.
+20:51:46 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:51:46 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:51:46 INFO  : 'con' command is executed.
+20:51:46 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:51:46 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+20:52:19 INFO  : Disconnected from the channel tcfchan#23.
+20:52:20 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:52:20 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+20:52:20 INFO  : 'jtag frequency' command is executed.
+20:52:20 INFO  : Context for 'APU' is selected.
+20:52:20 INFO  : System reset is completed.
+20:52:23 INFO  : 'after 3000' command is executed.
+20:52:23 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+20:52:24 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+20:52:24 INFO  : Context for 'APU' is selected.
+20:52:25 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+20:52:25 INFO  : 'configparams force-mem-access 1' command is executed.
+20:52:25 INFO  : Context for 'APU' is selected.
+20:52:25 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+20:52:25 INFO  : 'ps7_init' command is executed.
+20:52:25 INFO  : 'ps7_post_config' command is executed.
+20:52:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:52:25 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:52:25 INFO  : 'configparams force-mem-access 0' command is executed.
+20:52:25 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:52:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:52:25 INFO  : 'con' command is executed.
+20:52:25 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:52:25 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:02:26 INFO  : Disconnected from the channel tcfchan#24.
+21:02:27 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:02:27 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:02:27 INFO  : 'jtag frequency' command is executed.
+21:02:27 INFO  : Context for 'APU' is selected.
+21:02:27 INFO  : System reset is completed.
+21:02:30 INFO  : 'after 3000' command is executed.
+21:02:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:02:31 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:02:31 INFO  : Context for 'APU' is selected.
+21:02:31 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:02:31 INFO  : 'configparams force-mem-access 1' command is executed.
+21:02:31 INFO  : Context for 'APU' is selected.
+21:02:31 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:02:32 INFO  : 'ps7_init' command is executed.
+21:02:32 INFO  : 'ps7_post_config' command is executed.
+21:02:32 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:02:32 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:02:32 INFO  : 'configparams force-mem-access 0' command is executed.
+21:02:32 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:02:32 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:02:32 INFO  : 'con' command is executed.
+21:02:32 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:02:32 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:05:16 INFO  : Disconnected from the channel tcfchan#25.
+21:05:17 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:05:18 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:05:18 INFO  : 'jtag frequency' command is executed.
+21:05:18 INFO  : Context for 'APU' is selected.
+21:05:18 INFO  : System reset is completed.
+21:05:21 INFO  : 'after 3000' command is executed.
+21:05:21 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:05:22 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:05:22 INFO  : Context for 'APU' is selected.
+21:05:22 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:05:22 INFO  : 'configparams force-mem-access 1' command is executed.
+21:05:22 INFO  : Context for 'APU' is selected.
+21:05:22 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:05:22 INFO  : 'ps7_init' command is executed.
+21:05:22 INFO  : 'ps7_post_config' command is executed.
+21:05:22 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:05:23 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:05:23 INFO  : 'configparams force-mem-access 0' command is executed.
+21:05:23 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:05:23 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:05:23 INFO  : 'con' command is executed.
+21:05:23 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:05:23 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:06:46 INFO  : Disconnected from the channel tcfchan#26.
+21:06:47 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:06:47 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:06:47 INFO  : 'jtag frequency' command is executed.
+21:06:47 INFO  : Context for 'APU' is selected.
+21:06:47 INFO  : System reset is completed.
+21:06:50 INFO  : 'after 3000' command is executed.
+21:06:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:06:51 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:06:51 INFO  : Context for 'APU' is selected.
+21:06:51 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:06:51 INFO  : 'configparams force-mem-access 1' command is executed.
+21:06:51 INFO  : Context for 'APU' is selected.
+21:06:51 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:06:52 INFO  : 'ps7_init' command is executed.
+21:06:52 INFO  : 'ps7_post_config' command is executed.
+21:06:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:06:52 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:06:52 INFO  : 'configparams force-mem-access 0' command is executed.
+21:06:52 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:06:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:06:52 INFO  : 'con' command is executed.
+21:06:52 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:06:52 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:08:52 INFO  : Disconnected from the channel tcfchan#27.
+21:08:53 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:08:53 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:08:53 INFO  : 'jtag frequency' command is executed.
+21:08:53 INFO  : Context for 'APU' is selected.
+21:08:53 INFO  : System reset is completed.
+21:08:56 INFO  : 'after 3000' command is executed.
+21:08:56 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:08:57 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:08:57 INFO  : Context for 'APU' is selected.
+21:08:57 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:08:57 INFO  : 'configparams force-mem-access 1' command is executed.
+21:08:57 INFO  : Context for 'APU' is selected.
+21:08:57 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:08:58 INFO  : 'ps7_init' command is executed.
+21:08:58 INFO  : 'ps7_post_config' command is executed.
+21:08:58 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:08:58 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:08:58 INFO  : 'configparams force-mem-access 0' command is executed.
+21:08:58 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:08:58 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:08:58 INFO  : 'con' command is executed.
+21:08:58 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:08:58 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:11:47 INFO  : Disconnected from the channel tcfchan#28.
+21:11:48 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:11:48 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:11:48 INFO  : 'jtag frequency' command is executed.
+21:11:48 INFO  : Context for 'APU' is selected.
+21:11:48 INFO  : System reset is completed.
+21:11:51 INFO  : 'after 3000' command is executed.
+21:11:51 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:11:53 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:11:53 INFO  : Context for 'APU' is selected.
+21:11:53 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:11:53 INFO  : 'configparams force-mem-access 1' command is executed.
+21:11:53 INFO  : Context for 'APU' is selected.
+21:11:53 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:11:53 INFO  : 'ps7_init' command is executed.
+21:11:53 INFO  : 'ps7_post_config' command is executed.
+21:11:53 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:11:53 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:11:53 INFO  : 'configparams force-mem-access 0' command is executed.
+21:11:53 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:11:53 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:11:53 INFO  : 'con' command is executed.
+21:11:53 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:11:53 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:17:08 INFO  : Checking for BSP changes to sync application flags for project 'motor_app'...
+21:17:17 INFO  : Disconnected from the channel tcfchan#29.
+21:17:18 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:17:18 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:17:18 INFO  : 'jtag frequency' command is executed.
+21:17:18 INFO  : Context for 'APU' is selected.
+21:17:18 INFO  : System reset is completed.
+21:17:21 INFO  : 'after 3000' command is executed.
+21:17:21 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:17:23 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:17:23 INFO  : Context for 'APU' is selected.
+21:17:23 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:17:23 INFO  : 'configparams force-mem-access 1' command is executed.
+21:17:23 INFO  : Context for 'APU' is selected.
+21:17:23 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:17:23 INFO  : 'ps7_init' command is executed.
+21:17:23 INFO  : 'ps7_post_config' command is executed.
+21:17:23 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:17:23 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:17:23 INFO  : 'configparams force-mem-access 0' command is executed.
+21:17:23 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:17:23 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:17:24 INFO  : 'con' command is executed.
+21:17:24 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:17:24 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:18:15 INFO  : Disconnected from the channel tcfchan#30.
+21:18:16 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:18:16 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:18:16 INFO  : 'jtag frequency' command is executed.
+21:18:16 INFO  : Context for 'APU' is selected.
+21:18:16 INFO  : System reset is completed.
+21:18:19 INFO  : 'after 3000' command is executed.
+21:18:19 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:18:21 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:18:21 INFO  : Context for 'APU' is selected.
+21:18:21 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:18:21 INFO  : 'configparams force-mem-access 1' command is executed.
+21:18:21 INFO  : Context for 'APU' is selected.
+21:18:21 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:18:21 INFO  : 'ps7_init' command is executed.
+21:18:21 INFO  : 'ps7_post_config' command is executed.
+21:18:21 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:18:21 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:18:21 INFO  : 'configparams force-mem-access 0' command is executed.
+21:18:21 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:18:21 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:18:21 INFO  : 'con' command is executed.
+21:18:21 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:18:21 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:19:38 INFO  : Disconnected from the channel tcfchan#31.
+21:19:39 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:19:40 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:19:40 INFO  : 'jtag frequency' command is executed.
+21:19:40 INFO  : Context for 'APU' is selected.
+21:19:40 INFO  : System reset is completed.
+21:19:43 INFO  : 'after 3000' command is executed.
+21:19:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:19:44 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:19:44 INFO  : Context for 'APU' is selected.
+21:19:44 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:19:44 INFO  : 'configparams force-mem-access 1' command is executed.
+21:19:44 INFO  : Context for 'APU' is selected.
+21:19:44 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:19:44 INFO  : 'ps7_init' command is executed.
+21:19:44 INFO  : 'ps7_post_config' command is executed.
+21:19:44 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:19:45 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:19:45 INFO  : 'configparams force-mem-access 0' command is executed.
+21:19:45 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:19:45 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:19:45 INFO  : 'con' command is executed.
+21:19:45 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:19:45 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:20:45 INFO  : Disconnected from the channel tcfchan#32.
+21:20:46 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:20:47 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:20:47 INFO  : 'jtag frequency' command is executed.
+21:20:47 INFO  : Context for 'APU' is selected.
+21:20:47 INFO  : System reset is completed.
+21:20:50 INFO  : 'after 3000' command is executed.
+21:20:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:20:51 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:20:51 INFO  : Context for 'APU' is selected.
+21:20:51 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:20:51 INFO  : 'configparams force-mem-access 1' command is executed.
+21:20:51 INFO  : Context for 'APU' is selected.
+21:20:51 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:20:51 INFO  : 'ps7_init' command is executed.
+21:20:51 INFO  : 'ps7_post_config' command is executed.
+21:20:51 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:20:52 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:20:52 INFO  : 'configparams force-mem-access 0' command is executed.
+21:20:52 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:20:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:20:52 INFO  : 'con' command is executed.
+21:20:52 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:20:52 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+21:45:39 INFO  : Disconnected from the channel tcfchan#33.
+21:45:40 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:45:40 INFO  : Jtag cable 'Digilent Zybo Z7 210351BE7AB6A' is selected.
+21:45:40 INFO  : 'jtag frequency' command is executed.
+21:45:40 INFO  : Context for 'APU' is selected.
+21:45:40 INFO  : System reset is completed.
+21:45:43 INFO  : 'after 3000' command is executed.
+21:45:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}' command is executed.
+21:45:44 INFO  : Device configured successfully with "C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit"
+21:45:44 INFO  : Context for 'APU' is selected.
+21:45:44 INFO  : Hardware design and registers information is loaded from 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa'.
+21:45:44 INFO  : 'configparams force-mem-access 1' command is executed.
+21:45:44 INFO  : Context for 'APU' is selected.
+21:45:44 INFO  : Sourcing of 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl' is done.
+21:45:45 INFO  : 'ps7_init' command is executed.
+21:45:45 INFO  : 'ps7_post_config' command is executed.
+21:45:45 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:45:45 INFO  : The application 'C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:45:45 INFO  : 'configparams force-mem-access 0' command is executed.
+21:45:45 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351BE7AB6A" && level==0 && jtag_device_ctx=="jsn-Zybo Z7-210351BE7AB6A-13722093-0"}
+fpga -file C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/bitstream/dispenser_wrapper.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_plat/export/motor_plat/hw/dispenser_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/domev/ECE520/final_project_520/motor_vitis/motor_app/Debug/motor_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:45:45 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:45:45 INFO  : 'con' command is executed.
+21:45:45 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:45:45 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
+10:21:00 WARN  : channel "tcfchan#16" closed
+10:21:00 INFO  : Disconnected from the channel tcfchan#34.
