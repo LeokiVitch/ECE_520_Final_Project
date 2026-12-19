@@ -5,7 +5,7 @@
 The main goal of this project is to create an automatic bird feeder using the Zybo Z7 development board. The system will automatically dispense food and monitor activity at the feeder using a camera. The camera continuously records video and audio and saves the feed in an SD card. The videos are stored in 15 second clips and can record for 38 to 48 minutes before storage is full. A sensor will monitor the food level and automatically refill them when they become low.  
 
 ## Background and Methodology
-Some of the embedded systems concepts that were applied in this project include FPGA hardware design, GPIO, PWM, video processing, and audio processing. The expected outcome is a functional automated bird-feeding system that allows for wildlife observation with minimal human interaction. The system will be capable of recording and storing video and audio data on an SD card. It will also be continuously monitoring and refilling the foodwhen the levels become low.
+Some of the embedded systems concepts that were applied in this project include FPGA hardware design, GPIO, PWM, video processing, and audio processing. The expected outcome is a functional automated bird-feeding system that allows for wildlife observation with minimal human interaction. The system will be capable of recording and storing video and audio data on an SD card. It will also be continuously monitoring and refilling the food when the levels become low.
 
 ## Block Diagram
 <img width="1571" height="937" alt="image" src="https://github.com/user-attachments/assets/8f0a3c44-ed13-49bf-a0ce-5e4b6e10a32e" />
