@@ -8,7 +8,7 @@ The main goal of this project is to create an automatic bird feeder using the Zy
 This project was inspired by a birdhouse at home. Some of the embedded systems concepts applied in this project include FPGA hardware design, GPIO, PWM, video processing, and audio processing. The expected outcome is a functional automated bird-feeding system that allows for wildlife observation with minimal human interaction. The system will be capable of recording and storing video and audio data on an SD card. 
 
 ## Block Diagram
-<img width="1571" height="937" alt="image" src="https://github.com/user-attachments/assets/8f0a3c44-ed13-49bf-a0ce-5e4b6e10a32e" />
+<img width="785.5" height="468.5" alt="image" src="https://github.com/user-attachments/assets/8f0a3c44-ed13-49bf-a0ce-5e4b6e10a32e" />
 
 ## Hardware Block Design
 <img width="2778" height="1496" alt="image" src="https://github.com/user-attachments/assets/563267e1-07d4-40a8-9ab9-c938a71c1018" />
