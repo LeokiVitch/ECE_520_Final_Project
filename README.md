@@ -22,8 +22,8 @@ This project was inspired by a birdhouse at home. Some of the embedded systems c
 <img width="320" height="165" alt="image" src="https://github.com/user-attachments/assets/14ad1deb-ab8b-467e-9a53-951c1ec38fd3" />
 
 ## 3D Print Design
-<img width="215" height="204" alt="image" src="https://github.com/user-attachments/assets/08bbbd35-45b8-4962-a62b-1763f5f47697" />
-<img width="277" height="235" alt="image" src="https://github.com/user-attachments/assets/6dd68a53-b71f-4b49-9b8e-fa5969185703" />
+<img width="315" height="304" alt="image" src="https://github.com/user-attachments/assets/08bbbd35-45b8-4962-a62b-1763f5f47697" />
+<img width="377" height="335" alt="image" src="https://github.com/user-attachments/assets/6dd68a53-b71f-4b49-9b8e-fa5969185703" />
 
 For the bird feeder a self-dispensing water bowl for dogs was used to as the feeding tray. We took out the internal workings and replaced it with two circular shaped plates. One plate goes on the motor and rotates to dispense food. 
 
