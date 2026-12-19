@@ -11,15 +11,15 @@ This project was inspired by a birdhouse at home. Some of the embedded systems c
 <img width="785.5" height="468.5" alt="image" src="https://github.com/user-attachments/assets/8f0a3c44-ed13-49bf-a0ce-5e4b6e10a32e" />
 
 ## Hardware Block Design
-<img width="2778" height="1496" alt="image" src="https://github.com/user-attachments/assets/563267e1-07d4-40a8-9ab9-c938a71c1018" />
+<img width="1389" height="748" alt="image" src="https://github.com/user-attachments/assets/563267e1-07d4-40a8-9ab9-c938a71c1018" />
 
 ## Components Used
-<img width="1257" height="920" alt="image" src="https://github.com/user-attachments/assets/3d16fade-c18f-468f-b43a-0725ffda819b" />
+<img width="628.5" height="460" alt="image" src="https://github.com/user-attachments/assets/3d16fade-c18f-468f-b43a-0725ffda819b" />
 
 ## Pinout
-<img width="1289" height="536" alt="image" src="https://github.com/user-attachments/assets/a1c40f25-415e-4787-8455-d8549499b80d" />
+<img width="644.5" height="268" alt="image" src="https://github.com/user-attachments/assets/a1c40f25-415e-4787-8455-d8549499b80d" />
 
-<img width="1280" height="663" alt="image" src="https://github.com/user-attachments/assets/14ad1deb-ab8b-467e-9a53-951c1ec38fd3" />
+<img width="640" height="331.5" alt="image" src="https://github.com/user-attachments/assets/14ad1deb-ab8b-467e-9a53-951c1ec38fd3" />
 
 ## Video Demonstration
 https://canva.link/hjkmbgb2yvon7p9 
