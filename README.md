@@ -21,12 +21,17 @@ This project was inspired by a birdhouse at home. Some of the embedded systems c
 
 <img width="640" height="331.5" alt="image" src="https://github.com/user-attachments/assets/14ad1deb-ab8b-467e-9a53-951c1ec38fd3" />
 
+## 3D Print Design
+<img width="430" height="409" alt="image" src="https://github.com/user-attachments/assets/08bbbd35-45b8-4962-a62b-1763f5f47697" />
+<img width="377" height="335" alt="image" src="https://github.com/user-attachments/assets/6dd68a53-b71f-4b49-9b8e-fa5969185703" />
+
+For the bird feeder a self-dispensing water bowl for dogs was used to as the feeding tray. We took out the internal workings and replaced it with two circular shaped plates. One plate goes on the motor and moves to dispense food. 
+
 ## Video Demonstration
 https://canva.link/hjkmbgb2yvon7p9 
 
 ## Results and Improvements
 The feeder was able to successfully record and automatically dispense food. One improvement we would make is to use a more accurate sensor. Currently, the ultra-sonic sensor is able to detect low food levels, but it is not as accurate. Additionally, we would also like to integrate an object detection program with the camera to identify different bird species. 
-
 
 
 
