@@ -18,3 +18,4 @@ platform active {bird_feeder_plat}
 domain active {zynq_fsbl}
 bsp reload
 platform generate
+platform generate

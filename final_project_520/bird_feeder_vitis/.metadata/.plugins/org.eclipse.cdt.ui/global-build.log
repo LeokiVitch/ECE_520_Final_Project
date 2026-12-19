@@ -1,9 +1,40 @@
 Nothing to build in platform 'bird_feeder_plat'
 
-18:27:15 **** Incremental Build of configuration Debug for project bird_feeder_app ****
+17:24:30 **** Clean-only build of configuration Debug for project bird_feeder_app ****
+make clean 
+rm -rf  ./src/helloworld.o ./src/platform.o ./src/webcam.o  ./src/helloworld.d ./src/platform.d ./src/webcam.d  bird_feeder_app.elf.size  bird_feeder_app.elf
+' '
+17:24:31 **** Incremental Build of configuration Debug for project bird_feeder_app ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
 ' '
 make --no-print-directory main-build
-make[1]: Nothing to be done for 'main-build'.
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/sw/bird_feeder_plat/standalone_domain/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/sw/bird_feeder_plat/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: bird_feeder_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/sw/bird_feeder_plat/standalone_domain/bsplib/lib -o "bird_feeder_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: bird_feeder_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size bird_feeder_app.elf  |tee "bird_feeder_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  24929	   1176	  22608	  48713	   be49	bird_feeder_app.elf
+'Finished building: bird_feeder_app.elf.size'
+' '
+17:24:33 **** Incremental Build of configuration Debug for project bird_feeder_app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 57372 C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/bird_feeder_plat.xpfm standalone_domain C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_app_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/bird_feeder_plat.xpfm --sys_config bird_feeder_plat --bif C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_app_system/Debug/system.bif --bitstream C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_app/_ide/bitstream/dispenser_wrapper2.bit --elf C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_app/Debug/bird_feeder_app.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_app/_ide/bitstream/dispenser_wrapper2.bit
+Running C:/Xilinx/Vitis/2023.1/bin/bootgen  -image C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN

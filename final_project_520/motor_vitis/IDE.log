@@ -1383,3 +1383,12 @@ con
 21:45:45 INFO  : Launch script is exported to file 'C:\Users\domev\ECE520\final_project_520\motor_vitis\motor_app_system\_ide\scripts\debugger_motor_app-default.tcl'
 10:21:00 WARN  : channel "tcfchan#16" closed
 10:21:00 INFO  : Disconnected from the channel tcfchan#34.
+16:15:04 DEBUG : Logs will be stored at 'C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/motor_vitis/IDE.log'.
+16:15:04 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\domev\ECE520\ECE_520_Final_Project\final_project_520\motor_vitis\temp_xsdb_launch_script.tcl
+16:15:06 INFO  : XSCT server has started successfully.
+16:15:06 INFO  : Successfully done setting XSCT server connection channel  
+16:15:06 INFO  : plnx-install-location is set to ''
+16:15:06 INFO  : Successfully done setting workspace for the tool. 
+16:15:07 INFO  : Registering command handlers for Vitis TCF services
+16:15:08 INFO  : Successfully done query RDI_DATADIR 
+16:15:08 INFO  : Platform repository initialization has completed.

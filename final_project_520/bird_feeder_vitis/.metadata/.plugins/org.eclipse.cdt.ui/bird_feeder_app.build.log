@@ -1,10 +1,30 @@
-18:27:15 **** Incremental Build of configuration Debug for project bird_feeder_app ****
+17:24:31 **** Incremental Build of configuration Debug for project bird_feeder_app ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
 ' '
 make --no-print-directory main-build
-make[1]: Nothing to be done for 'main-build'.
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/sw/bird_feeder_plat/standalone_domain/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/sw/bird_feeder_plat/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: bird_feeder_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/sw/bird_feeder_plat/standalone_domain/bsplib/lib -o "bird_feeder_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: bird_feeder_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size bird_feeder_app.elf  |tee "bird_feeder_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  24929	   1176	  22608	  48713	   be49	bird_feeder_app.elf
+'Finished building: bird_feeder_app.elf.size'
+' '
 
-18:27:16 Build Finished (took 652ms)
+17:24:33 Build Finished (took 2s.21ms)
 

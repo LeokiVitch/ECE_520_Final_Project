@@ -25,3 +25,6 @@ timestamp=[2026-12-05 20:51:23], mode=BUILD, duration=0:00:06.048, duration_ms=6
 timestamp=[2026-12-05 20:51:25], mode=BUILD, duration=0:00:00.478, duration_ms=478, data={name=motor_app, configuration=Debug, clean_build=false}
 timestamp=[2026-12-05 20:51:33], mode=BUILD, duration=0:00:00.462, duration_ms=462, data={name=motor_app, configuration=Debug, clean_build=false}
 timestamp=[2026-12-05 21:17:09], mode=BUILD, duration=0:00:01.639, duration_ms=1639, data={name=motor_app, configuration=Debug, clean_build=false}
+timestamp=[2026-12-18 16:15:07], mode=WORKBENCH_START, duration=0:00:08.318, duration_ms=8318, data={}
+timestamp=[2026-12-18 16:15:07], mode=WORKBENCH_UI_INIT, duration=0:00:00.221, duration_ms=221, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,motor_app,motor_app_system,motor_plat}
+timestamp=[2026-12-18 16:15:08], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.346, duration_ms=346, data={}

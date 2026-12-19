@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="bird_feeder_app" location="C:/Users/domev/ECE520/final_project_520/bird_feeder_vitis/bird_feeder_app" platform="C:/Users/domev/ECE520/ECE_520_Final_Project/final_project_520/bird_feeder_vitis/bird_feeder_plat/export/bird_feeder_plat/bird_feeder_plat.xpfm" platformUID="xilinx:zybo-z7-10::0.0(custom)" systemProject="bird_feeder_app_system" sysConfig="bird_feeder_plat" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="4aa015c74e0662bfa37a26bda06ac848">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.317388237">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.952141322" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

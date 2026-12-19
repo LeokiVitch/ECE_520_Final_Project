@@ -44,7 +44,7 @@
  *   uartlite    Configurable only in HW design
  *   ps7_uart    115200 (configured by bootrom/bsp)
  */
-
+// This files was used to check if pins were configured correctly
 #include <stdio.h>
 #include "platform.h"
 #include "xil_printf.h"

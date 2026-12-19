@@ -11,6 +11,7 @@
     <persistedState key="aggregateWorkingSetId" value="Aggregate for window 1796497948531"/>
     <persistedState key="show_in_time" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;show_in_time/>"/>
     <tags>topLevel</tags>
+    <tags>shellMaximized</tags>
     <children xsi:type="basic:PartSashContainer" xmi:id="_BKk1BfDeEfGQyIcztkBOEw" selectedElement="_BKk1BvDeEfGQyIcztkBOEw" horizontal="true">
       <children xsi:type="advanced:PerspectiveStack" xmi:id="_BKk1BvDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.ide.perspectivestack" containerData="7500" selectedElement="_BKumAPDeEfGQyIcztkBOEw">
         <children xsi:type="advanced:Perspective" xmi:id="_BKumAPDeEfGQyIcztkBOEw" elementId="com.xilinx.ide.application.ui.perspectve" selectedElement="_BKumAfDeEfGQyIcztkBOEw" label="Design">
@@ -54,10 +55,9 @@
               </children>
             </children>
             <children xsi:type="basic:PartSashContainer" xmi:id="_BKumB_DeEfGQyIcztkBOEw" containerData="7500" selectedElement="_BKumCPDeEfGQyIcztkBOEw">
-              <children xsi:type="basic:PartSashContainer" xmi:id="_BKumCPDeEfGQyIcztkBOEw" containerData="7500" selectedElement="_BKumCvDeEfGQyIcztkBOEw" horizontal="true">
+              <children xsi:type="basic:PartSashContainer" xmi:id="_BKumCPDeEfGQyIcztkBOEw" containerData="7500" selectedElement="_BKumCfDeEfGQyIcztkBOEw" horizontal="true">
                 <children xsi:type="advanced:Placeholder" xmi:id="_BKumCfDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.editorss" containerData="8000" ref="_BKQE-PDeEfGQyIcztkBOEw"/>
                 <children xsi:type="basic:PartStack" xmi:id="_BKumCvDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.views.ContentOutlineMStack" containerData="2000" selectedElement="_BKumC_DeEfGQyIcztkBOEw">
-                  <tags>active</tags>
                   <children xsi:type="advanced:Placeholder" xmi:id="_BKumC_DeEfGQyIcztkBOEw" elementId="org.eclipse.ui.views.ContentOutline" ref="_BKk1AfDeEfGQyIcztkBOEw" closeable="true">
                     <tags>View</tags>
                     <tags>categoryTag:General</tags>
@@ -393,6 +393,7 @@
       <children xsi:type="basic:PartStack" xmi:id="_BKQE-fDeEfGQyIcztkBOEw" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_BGl3cPDfEfGQyIcztkBOEw">
         <tags>org.eclipse.e4.primaryDataStack</tags>
         <tags>EditorStack</tags>
+        <tags>active</tags>
         <children xsi:type="basic:Part" xmi:id="_bY9NcPDeEfGQyIcztkBOEw" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="motor_plat" iconURI="platform:/plugin/com.xilinx.sdx.scw/icons/ide_16.png" closeable="true">
           <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;com.xilinx.sdx.scw.ui.editor.ScwEditor&quot; name=&quot;platform.spr&quot; partName=&quot;motor_plat&quot; title=&quot;motor_plat&quot; tooltip=&quot;motor_plat/platform.spr&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/motor_plat/platform.spr&quot;/>&#xD;&#xA;&lt;/editor>"/>
           <tags>Editor</tags>
@@ -412,10 +413,12 @@
           <tags>com.xilinx.sdx.ui.settingseditor</tags>
         </children>
         <children xsi:type="basic:Part" xmi:id="_BGl3cPDfEfGQyIcztkBOEw" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="helloworld.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;helloworld.c&quot; partName=&quot;helloworld.c&quot; title=&quot;helloworld.c&quot; tooltip=&quot;motor_app/src/helloworld.c&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/motor_app/src/helloworld.c&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;2922&quot; selectionTopPixel=&quot;1131&quot;/>&#xD;&#xA;&lt;/editor>"/>
+          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;helloworld.c&quot; partName=&quot;helloworld.c&quot; title=&quot;helloworld.c&quot; tooltip=&quot;motor_app/src/helloworld.c&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/motor_app/src/helloworld.c&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;2222&quot; selectionTopPixel=&quot;756&quot;/>&#xD;&#xA;&lt;/editor>"/>
           <tags>Editor</tags>
           <tags>removeOnHide</tags>
           <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
+          <tags>active</tags>
+          <tags>activeOnClose</tags>
         </children>
       </children>
     </sharedElements>
@@ -437,7 +440,7 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_BKZ2HfDeEfGQyIcztkBOEw" elementId="com.xilinx.sdx.assistant.assistantView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Assistant" iconURI="platform:/plugin/com.xilinx.sdx.assistant/icons/assistant_view.png" tooltip="Assistant to manage Scout project setup, builds, and reports." closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="com.xilinx.sdx.assistant.view.SDXAssistantView"/>
       <persistedState key="originalCompatibilityViewBundle" value="com.xilinx.sdx.assistant"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view AssistantView.EXPANSION=&quot;motor_app_system&quot;/>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view AssistantView.EXPANSION=&quot;motor_app_system,motor_app_system/motor_app&quot;/>"/>
       <tags>View</tags>
       <tags>categoryTag:Vitis</tags>
       <menus xmi:id="_BlDxkPDeEfGQyIcztkBOEw" elementId="com.xilinx.sdx.assistant.assistantView">
@@ -506,8 +509,6 @@
       <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
       <tags>View</tags>
       <tags>categoryTag:General</tags>
-      <tags>active</tags>
-      <tags>activeOnClose</tags>
       <menus xmi:id="_BmRSgPDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.views.ContentOutline">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
@@ -3349,9 +3350,10 @@
   <addons xmi:id="_AzgY5_DeEfGQyIcztkBOEw" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_AzgY6PDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_Azw3gPDeEfGQyIcztkBOEw" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_OtyiIftBEfGqX_ZCL-5Jlw" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_dz0JgGOlEeSMMaPQU2nlzw" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <addons xmi:id="_A31fMPDeEfGQyIcztkBOEw" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_OuP1IPtBEfGqX_ZCL-5Jlw" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
   <categories xmi:id="_A03DsPDeEfGQyIcztkBOEw" elementId="org.eclipse.team.ui.category.team" name="Team" description="Actions that apply when working with a Team"/>
   <categories xmi:id="_A03DsfDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>
   <categories xmi:id="_A03DsvDeEfGQyIcztkBOEw" elementId="org.eclipse.ui.category.edit" name="Edit"/>
