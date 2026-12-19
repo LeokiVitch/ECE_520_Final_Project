@@ -17,9 +17,9 @@ This project was inspired by a birdhouse at home. Some of the embedded systems c
 <img width="628.5" height="460" alt="image" src="https://github.com/user-attachments/assets/3d16fade-c18f-468f-b43a-0725ffda819b" />
 
 ## Pinout
-<img width="1893" height="791" alt="image" src="https://github.com/user-attachments/assets/ad4daac6-615b-43b8-91e6-ea0992cc5e32" />
+<img width="631" height="263" alt="image" src="https://github.com/user-attachments/assets/ad4daac6-615b-43b8-91e6-ea0992cc5e32" />
 
-<img width="1888" height="969" alt="image" src="https://github.com/user-attachments/assets/0fdf12f2-9700-4c37-84a4-32ab711b6823" />
+<img width="629" height="323" alt="image" src="https://github.com/user-attachments/assets/0fdf12f2-9700-4c37-84a4-32ab711b6823" />
 
 ## 3D Print Design
 <img width="315" height="304" alt="image" src="https://github.com/user-attachments/assets/08bbbd35-45b8-4962-a62b-1763f5f47697" />
